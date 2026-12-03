@@ -33,7 +33,7 @@
     "setup:custom": "node ./epicshop/setup-custom.js",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "typecheck": "tsc -b"
+    "typecheck": "node --max-old-space-size=4096 ./node_modules/typescript/bin/tsc -b"
   },
   "keywords": [],
   "author": "Kent C. Dodds <me@kentcdodds.com> (https://kentcdodds.com/)",
