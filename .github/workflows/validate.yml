@@ -36,6 +36,8 @@ jobs:
           # Kept getting npm ECOMPROMISED errors on windows. This fixed it.
           npm_config_cache: ${{ runner.temp }}/npm-cache
           npm_config_timing: true
+          NPM_CONFIG_AUDIT: 'false'
+          NPM_CONFIG_FUND: 'false'
           SKIP_PLAYWRIGHT: true
           SKIP_PLAYGROUND: true
         run: |
